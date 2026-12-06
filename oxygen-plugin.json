@@ -1,0 +1,8 @@
+{
+  "id": "oxy-prompts",
+  "name": "OxygenCode 官方提示词包",
+  "version": "1.2.2",
+  "description": "十类框架原创提示词:身份/行为准则/任务执行/工具纪律/Git/子代理/实用功能/斜杠命令/条件提醒/技能钩子。安装后自动导入应用提示词包,按需注入。",
+  "author": "mybasketballgames",
+  "extensionPoints": {}
+}
